@@ -1,140 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lily Massage | Massage & Wellness</title>
-<meta name="description" content="Lily Massage — thoughtful massage therapy for relaxation, comfort and wellness. Book a session today.">
-<style>
-:root{--cream:#f8f4ee;--ink:#283c32;--green:#5a276b;--gold:#c79a42;--muted:#68766d;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
-header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:rgba(255,255,255,.96);border-bottom:1px solid #e9e1d7;position:sticky;top:0;z-index:10;box-shadow:0 4px 22px rgba(40,60,50,.06)}
-.brand{font-size:1.12rem;letter-spacing:2.8px;font-weight:800;color:var(--green)}.brand small{display:block;font-size:.58rem;letter-spacing:3px;color:var(--gold);font-weight:600;margin-top:-5px}nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:.9rem;font-weight:600;transition:color .2s}nav a:hover{color:var(--gold)}
-.hero{padding:78px 7%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:42px;background:radial-gradient(circle at top left,#f1e7d9 0,transparent 42%),linear-gradient(120deg,#f3eee6,#fbf9f5)}
-.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
-h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.08;margin:14px 0;color:var(--green)}h2{font-size:2.15rem;color:var(--green);margin:8px 0 15px}
-.hero p{font-size:1.1rem;color:var(--muted);max-width:620px}
-.hero-image{min-height:430px;border-radius:28px;background:url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=85') center/cover}
-.btn{display:inline-block;background:var(--green);color:white;text-decoration:none;padding:14px 25px;border-radius:30px;margin:12px 8px 0 0;font-weight:700;letter-spacing:.2px;box-shadow:0 8px 20px rgba(40,60,50,.13);transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px);background:#3f5949}.hero-phone{display:block;margin-top:22px;color:var(--ink);font-weight:700;font-size:1rem}.hero-phone a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--gold)}
-section{padding:68px 7%}.section-title{text-align:center;max-width:720px;margin:0 auto 34px}.section-title p{color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{padding:28px;background:white;border:1px solid #eee7df;border-radius:20px;box-shadow:0 10px 32px rgba(40,60,50,.055);transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(40,60,50,.1)}.card h3{color:var(--green);margin-top:0}.card p{color:var(--muted)}
-.about{background:#e9e5da;display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.about-photo{min-height:350px;border-radius:20px;background:url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=85') center/cover}.about p{color:#4f6157}
-.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gallery-grid img{width:100%;height:280px;object-fit:cover;border-radius:16px;display:block}
-.booking{background:#ede8df}.booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.booking-card{background:white;border-radius:18px;padding:28px}.booking-card p{color:var(--muted)}.booking-card ul{padding-left:20px}
-.contact{text-align:center;background:var(--green);color:#f7f3ec}.contact h2{color:white}.contact p{max-width:700px;margin:0 auto;color:#e1e9e2}.contact .btn{background:#d5b07c;color:#253a32}.contact .phone{color:#fff;margin-top:18px}
-footer{text-align:center;padding:28px;color:var(--muted);font-size:.9rem;background:#fff;border-top:1px solid #eee7df}
-
-.price{font-size:1.15rem;font-weight:800;color:var(--gold)}
-.booking-card label{display:block;font-weight:700;margin:13px 0;color:var(--ink)}
-.booking-card input,.booking-card select{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #d9d1c8;border-radius:9px;background:#fff;font:inherit;color:var(--ink)}
-.total-box{background:#f8f4ee;padding:15px;border-radius:12px;margin:18px 0;line-height:2}
-.grand-total{font-size:1.15rem;border-top:1px solid #ddd;padding-top:7px}
-.pay-button{border:0;cursor:pointer;font:inherit;width:100%;margin:8px 0}
-.small-note,.form-message{font-size:.88rem;color:var(--muted)}
-
-@media(max-width:760px){header{padding:16px 6%;position:static}.brand{font-size:1rem}nav{width:100%;display:flex;flex-wrap:wrap;gap:8px 14px}nav a{margin:0;font-size:.85rem}.hero,.about,.booking-grid{grid-template-columns:1fr;padding:50px 6%}.hero-image{min-height:280px}section{padding:55px 6%}.cards,.gallery-grid{grid-template-columns:1fr}.gallery-grid img{height:300px}h1{font-size:2.8rem}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Malory Massage Therapy — personalized therapeutic massage and skincare sessions. Relax, rejuvenate, recover and find relief.">
+  <title>Malory Massage Therapy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="brand"><span style="display:flex;align-items:center;gap:10px">
-    <svg width="48" height="48" viewBox="0 0 64 64" aria-label="Lily Massage logo" role="img">
-      <path d="M32 52 C25 43 17 42 10 44 C17 34 24 33 32 40 C40 33 47 34 54 44 C47 42 39 43 32 52Z" fill="#c79a42"/>
-      <path d="M32 42 C19 32 18 19 32 9 C46 19 45 32 32 42Z" fill="#5a276b"/>
-      <path d="M32 38 C26 29 26 20 32 14 C38 20 38 29 32 38Z" fill="#f8f4ee"/>
-      <path d="M13 31 C6 21 12 13 22 16 C22 24 19 28 13 31Z" fill="#c79a42"/>
-      <path d="M51 31 C58 21 52 13 42 16 C42 24 45 28 51 31Z" fill="#c79a42"/>
-    </svg><span>LILY MASSAGE<small>RELAX · RESTORE · RENEW</small></span></span></div>
-  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#booking">Booking</a><a href="#contact">Contact</a></nav>
-</header>
-<main>
-<section class="hero">
-  <div><div class="eyebrow">Massage therapy · Relaxation · Wellness</div>
-  <h1>Relax. Restore.<br>Feel renewed.</h1>
-  <p>Give yourself a moment to breathe, unwind and recharge. At Lily Massage, every session is approached with care, comfort and attention to your wellness goals.</p>
-  <a class="btn" href="#booking">Book an Appointment</a><a class="btn" href="https://wa.me/15599146682?text=Hello%20Lily%20Massage%2C%20I%20would%20like%20to%20make%20a%20booking." target="_blank" rel="noopener">Chat on WhatsApp</a><div class="hero-phone">Call to book: <a href="tel:+15598799568">+1 (559) 879-9568</a></div>
-  </div><div class="hero-image" role="img" aria-label="Relaxing spa treatment room"></div>
-</section>
-<section id="services">
-  <div class="section-title"><div class="eyebrow">Thoughtful care, tailored to you</div><h2>Our Massage Services</h2><p>Choose the experience that suits you. Every session is guided by your comfort, preferences and wellness goals.</p></div>
-  <div class="cards">
-    <article class="card"><h3>Relaxation Massage</h3><p>Gentle, soothing techniques to promote relaxation and ease everyday stress and tension.</p><p class="price">$80</p></article>
-    <article class="card"><h3>Deep Tissue Massage</h3><p>Focused techniques for muscle tightness and areas that may benefit from deeper pressure, adjusted to your comfort.</p><p class="price">$100</p></article>
-    <article class="card"><h3>Full Body Massage</h3><p>A head-to-toe relaxation experience with an emphasis on comfort, calm and rejuvenation.</p><p class="price">$120</p></article>
-    <article class="card"><h3>Back, Neck & Shoulder</h3><p>A focused session for common tension areas, especially after long days or desk work.</p><p class="price">$60</p></article>
-    <article class="card"><h3>Hot Stone Massage</h3><p>A soothing treatment using comfortably warmed stones as part of a relaxing massage experience.</p><p class="price">$130</p></article>
-    <article class="card"><h3>Swedish Massage</h3><p>A classic massage using flowing techniques to support relaxation and comfort.</p><p class="price">$90</p></article>
-    <article class="card"><h3>Aromatherapy Massage</h3><p>A relaxing massage experience using aromatic oils, subject to your preferences.</p><p class="price">$110</p></article>
-    <article class="card"><h3>Couples Massage</h3><p>A shared relaxation experience for two people, subject to appointment availability.</p><p class="price">$200</p></article>
-  </div>
-</section>
-<section id="about" class="about">
-  <div class="about-photo" role="img" aria-label="Serene massage spa setting"></div>
-  <div><div class="eyebrow">Welcome to Lily Massage</div><h2>About Lily</h2>
-  <p>Hello and welcome! I'm Lily, a massage therapist who believes that caring for your body and taking time to relax are important parts of feeling your best.</p>
-  <p>My goal is to provide a peaceful, welcoming and respectful experience where you can slow down, release everyday stress and enjoy a little time for yourself. I take the time to understand your preferences and make your session as comfortable as possible.</p>
-  <p>Whether you're looking for relaxation or relief from everyday muscle tension, I look forward to welcoming you.</p></div>
-</section>
-<section id="gallery">
-  <div class="section-title"><div class="eyebrow">A peaceful experience</div><h2>Massage Gallery</h2><p>Explore the calm, comfort and wellness atmosphere of massage therapy.</p></div>
-  <div class="gallery-grid">
-    <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=85" alt="Massage therapist working in a calm spa">
-    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85" alt="Spa room with soothing atmosphere">
-    <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=900&q=85" alt="Relaxing massage treatment">
-    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=85" alt="Massage and spa wellness treatment">
-    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=85" alt="Peaceful wellness room">
-    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85" alt="Comfortable spa treatment room">
-  </div>
-</section>
-
-<section id="reviews">
-  <div class="section-title"><div class="eyebrow">Kind words</div><h2>Client Testimonials</h2><p>Sample testimonial layout — replace these with genuine client reviews as you receive them.</p></div>
-  <div class="cards">
-    <article class="card"><div style="color:#b68b59;letter-spacing:3px">★★★★★</div><h3>“Such a relaxing experience!”</h3><p>“The atmosphere was peaceful and welcoming. I left feeling relaxed and refreshed. I would definitely recommend booking a session.”</p><p><strong>— Sample Client</strong></p></article>
-    <article class="card"><div style="color:#b68b59;letter-spacing:3px">★★★★★</div><h3>“Wonderful attention to detail.”</h3><p>“The session felt thoughtful and comfortable. Lily listened to what I needed and made sure I was comfortable throughout.”</p><p><strong>— Sample Client</strong></p></article>
-    <article class="card"><div style="color:#b68b59;letter-spacing:3px">★★★★★</div><h3>“I can't wait to return.”</h3><p>“A lovely experience from start to finish. The space felt calm, and I enjoyed having time to unwind. I look forward to my next visit.”</p><p><strong>— Sample Client</strong></p></article>
-  </div>
-</section>
-
-<section id="booking" class="booking">
-  <div class="section-title"><div class="eyebrow">Appointments</div><h2>Booking Information</h2><p>To make your appointment smooth and comfortable, please contact me before your visit.</p></div>
-  <div class="booking-grid">
-    <div class="booking-card"><h3>Request your appointment</h3>
-      <form id="bookingForm">
-        <label>Full name<input name="name" required autocomplete="name" placeholder="Your full name"></label>
-        <label>Email address<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
-        <label>Phone number<input name="phone" required autocomplete="tel" placeholder="Your phone number"></label>
-        <label>Massage service<select name="service" id="serviceSelect" required><option value="">Choose a service</option>
-          <option value="relaxation">Relaxation Massage — $80</option><option value="deep_tissue">Deep Tissue Massage — $100</option><option value="full_body">Full Body Massage — $120</option><option value="back_neck_shoulder">Back, Neck & Shoulder — $60</option><option value="hot_stone">Hot Stone Massage — $130</option><option value="swedish">Swedish Massage — $90</option><option value="aromatherapy">Aromatherapy Massage — $110</option><option value="couples">Couples Massage — $200</option>
-        </select></label>
-        <label>Preferred appointment date<input name="date" type="date" required></label>
-        <label>Preferred time<input name="time" type="time" required></label>
-        <label>Are you a new client?<select name="newClient" id="newClient"><option value="yes">Yes — add $50 booking fee</option><option value="no">No</option></select></label>
-        <div class="total-box"><div>Massage price: <strong id="servicePrice">$0.00</strong></div><div>Booking fee: <strong id="bookingFee">$50.00</strong></div><div class="grand-total">Total: <strong id="grandTotal">$50.00</strong></div></div>
-        <label>Choose payment method<select name="method" required><option value="paystack">Debit / Credit Card (Paystack)</option><option value="nowpayments">NOWPayments</option></select></label>
-        <button class="btn pay-button" type="submit" id="payButton">Continue to secure payment</button>
-        <p id="formMessage" class="form-message" role="status"></p>
-        <p class="small-note">Payment is processed securely by the selected provider. Appointment is not confirmed until payment is verified and Lily Massage confirms availability.</p>
-      </form>
+  <header class="header" id="home">
+    <div class="container nav">
+      <a href="#home" class="brand">
+        <img src="assets/malory-logo.png" alt="Malory Massage Therapy logo">
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-button" href="https://wa.me/15599146682?text=Hello%20Malory%20Massage%20Therapy%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book Now</a>
+      </nav>
     </div>
-    <div class="booking-card"><h3>Before your session</h3><ul><li>Choose your preferred date and time in the form.</li><li>The $50 booking fee is additional for new clients and is added to the full massage price.</li><li>Returning clients do not pay the new-client booking fee.</li><li>Please wait for appointment confirmation before attending.</li><li>Your comfort, boundaries and privacy are respected.</li></ul></div>
-  </div>
-</section>
-<section id="contact" class="contact">
-  <div class="eyebrow">Your time to unwind</div><h2>Book Your Massage</h2><p>For bookings, questions or availability, contact Lily Massage through WhatsApp or phone.</p>
-  <a class="btn" href="https://wa.me/15599146682?text=Hello%20Lily%20Massage%2C%20I%20would%20like%20to%20make%20a%20booking." target="_blank" rel="noopener">WhatsApp 1</a>
-  <a class="btn" href="https://wa.me/15595639020?text=Hello%20Lily%20Massage%2C%20I%20would%20like%20to%20make%20a%20booking." target="_blank" rel="noopener">WhatsApp 2</a>
-  <p class="phone">Call: <a style="color:white" href="tel:+15598799568">+1 (559) 879-9568</a></p>
-</section>
-</main>
-<footer>© 2026 Lily Massage · Relaxation & Wellness</footer>
+  </header>
 
-<script>
-const servicePrices={relaxation:80,deep_tissue:100,full_body:120,back_neck_shoulder:60,hot_stone:130,swedish:90,aromatherapy:110,couples:200};
-const form=document.getElementById('bookingForm'), serviceSelect=document.getElementById('serviceSelect'), newClient=document.getElementById('newClient');
-function updateTotal(){const price=servicePrices[serviceSelect.value]||0;const fee=newClient.value==='yes'?50:0;document.getElementById('servicePrice').textContent='$'+price.toFixed(2);document.getElementById('bookingFee').textContent='$'+fee.toFixed(2);document.getElementById('grandTotal').textContent='$'+(price+fee).toFixed(2)}
-serviceSelect.addEventListener('change',updateTotal);newClient.addEventListener('change',updateTotal);updateTotal();
-form.addEventListener('submit',async e=>{e.preventDefault();const button=document.getElementById('payButton'),msg=document.getElementById('formMessage');button.disabled=true;button.textContent='Preparing secure checkout…';msg.textContent='';const data=Object.fromEntries(new FormData(form).entries());try{const response=await fetch('/api/create-payment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});const result=await response.json();if(!response.ok)throw new Error(result.error||'Unable to start payment.');if(!result.checkoutUrl)throw new Error('Payment provider did not return a checkout link.');window.location.href=result.checkoutUrl;}catch(err){msg.textContent=err.message;button.disabled=false;button.textContent='Continue to secure payment';}});
-</script>
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">MALORY MASSAGE THERAPY</p>
+        <h1>Relax. Rejuvenate.<br><span>Recover. Find Relief.</span></h1>
+        <p class="hero-text">Personalized therapeutic massage and skincare sessions designed around your needs, your comfort and your well-being.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://wa.me/15599146682?text=Hello%20Malory%20Massage%20Therapy%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book an Appointment</a>
+          <a class="button secondary" href="#services">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro section">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow">THE MALORY WAY®</p>
+          <h2>Care that is tailored to you.</h2>
+        </div>
+        <p>At Malory Massage, we focus on providing personalized, therapeutic massage and skincare sessions. Every session is tailored to meet your specific needs, helping you relax, rejuvenate, recover, and find relief.</p>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container split">
+        <div class="image-card">
+          <img src="assets/massage-1.jpeg" alt="Therapeutic massage session">
+          <div class="floating-card"><strong>Personalized</strong><span>Wellness care</span></div>
+        </div>
+        <div class="section-copy">
+          <p class="eyebrow">ABOUT MALORY</p>
+          <h2>Wellness with a personal touch.</h2>
+          <p>Our approach combines thoughtful touch, relaxation and whole-body wellness. We create a calm environment where you can step away from daily stress and focus on feeling your best.</p>
+          <p>Our commitment to your well-being is backed by <strong>The Elements Wellness Program™</strong> and <strong>The Elements Promise™</strong>.</p>
+          <a class="text-link" href="#contact">Talk to us about your session →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="center-heading">
+          <p class="eyebrow">OUR SERVICES</p>
+          <h2>Designed around your wellness.</h2>
+          <p>Choose the experience that fits your needs, or contact us to discuss a personalized session.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon">✦</div>
+            <h3>Full Body Massage</h3>
+            <p>A relaxing, personalized massage experience focused on helping your body unwind and recover.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">◌</div>
+            <h3>Skin Care Treatment</h3>
+            <p>Self-care treatments designed to complement your wellness routine and leave you feeling refreshed.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">♡</div>
+            <h3>Whole-Body Wellness</h3>
+            <p>A wellness philosophy that considers relaxation, recovery and overall comfort as part of your care.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">+</div>
+            <h3>And More</h3>
+            <p>Have something specific in mind? Contact Malory to discuss available treatments and your needs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container">
+        <p>“Your time to relax is time well spent.”</p>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="center-heading">
+          <p class="eyebrow">THE EXPERIENCE</p>
+          <h2>A space for relaxation and renewal.</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="assets/massage-2.jpeg" alt="Back massage treatment">
+          <img src="assets/massage-3.jpeg" alt="Professional massage therapy">
+          <img src="assets/massage-1.jpeg" alt="Relaxing massage treatment">
+        </div>
+      </div>
+    </section>
+
+    <section class="promise section">
+      <div class="container promise-box">
+        <div>
+          <p class="eyebrow">THE ELEMENTS PROMISE™</p>
+          <h2>Leave feeling your best.</h2>
+        </div>
+        <p>From the moment you arrive to the end of your session, our goal is to provide a calm, comfortable and personalized wellness experience.</p>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">CONTACT MALORY</p>
+          <h2>Ready to make time for yourself?</h2>
+          <p>Send us a message to ask about availability, services or to schedule your appointment.</p>
+          <div class="contact-list">
+            <a href="https://wa.me/15599146682" target="_blank" rel="noopener"><span>WhatsApp</span><strong>+1 (559) 914-6682</strong></a>
+            <a href="mailto:joybarnett006@gmail.com"><span>Email</span><strong>joybarnett006@gmail.com</strong></a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>Book your session</h3>
+          <p>Message us directly on WhatsApp and let us know the service you're interested in.</p>
+          <a class="button primary full" href="https://wa.me/15599146682?text=Hello%20Malory%20Massage%20Therapy%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Message on WhatsApp</a>
+          <a class="button outline full" href="mailto:joybarnett006@gmail.com?subject=Malory%20Massage%20Therapy%20Appointment">Send an Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/malory-logo.png" alt="Malory Massage Therapy logo">
+        <p>Relax • Rejuvenate • Recover • Find Relief</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Malory Massage Therapy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
